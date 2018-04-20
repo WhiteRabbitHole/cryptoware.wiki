@@ -1,7 +1,7 @@
 Classification: Unclassified/Unprotected
 
 
-# WINDOWS INSTALLATION & GPU CONFIGURATION FOR MINING RIG
+# OS INSTALLATION & GPU CONFIGURATION 
 
 _Important:_
 *  Do not plug the Ethernet cable to your mining rig while windows installation or after that.
@@ -100,10 +100,10 @@ Rif. http://1stminingrig.com/best-windows-setup-configuration-tweaks-for-mining/
 - stratum proxy
 
 1. Clean PC from previous Drivers
-Run DDU and select to uninstall current drivers in safe mode
+ Run DDU and select to uninstall current drivers in safe mode
 2. Extract Drivers
-Run 17.5.2 driver file and extract the files, skip the installation
-Run 16.11.5 driver file and extract the files, skip the installation
+ Run 17.5.2 driver file and extract the files, skip the installation
+ Run 16.11.5 driver file and extract the files, skip the installation
 
 3. Copy drivers
 Once extracted both driver versions, go to extracted files of driver version 16.11.5 C:\AMD\Non-WHQL-Win10-64Bit-Radeon-Software-Crimson-16.11.5-Nov25\Packages\Drivers\Display\WT6A_INF\B309089 and copy everything
@@ -171,46 +171,59 @@ Paste the following code:
 
 save,close and run start.bat
 
-EOF
+### SSD CLONING
+
+how to clone an SSD of a mining rig, to an SSD of a NEW mining rig so that it takes all the settings, programs and the system with it so it is a plug and play for building multiple rigs very fast.
+
+Steps taken:
+1. Add the NEW SSD To an already working Mining Rig
+2. Make sure the new SSD is found in Device Manager (Restart computer may help)
+3. Create Simple Volume on the Unallocated Storage SSD in Disk Manager.
+4. Use EasyUS to Clone the SSD to the NEW SSD (Make sure to select the whole SSD with ALL PARTITIONS INCLUDED!)
+5. After cloning to the new SSD, Unplug it when your power is off
+6. Put in the NEW Cloned SSD into your NEW Mining rig
+7. Start it up, (if you see it saying SELECT PROPPER BOOT DEVICE you forgot ALL THE PARTITIONS on cloning)
+8. After startup, reinstall the AMD Mining drivers and after install close the AMD installer and run the atikmdag patcher BEFORE RESARTING!
+9. You are done!
 ===
 
 
-COMMENTS:
-Ti • 7 months ago
-Hi again guys!
-I was working around to figure out how to make this new beta driver (one with "DAG issue" fix) work stable, 
-run without memory controller errors, use less power and keep temp on ~50 degrees. And finally I've found sweet spot :)
+> COMMENTS:
+> Ti • 7 months ago
+> Hi again guys!
+> I was working around to figure out how to make this new beta driver (one with "DAG issue" fix) work stable, 
+> run without memory controller errors, use less power and keep temp on ~50 degrees. And finally I've found sweet spot :)
 
-THIS IS ONLY FOR BETA DRIVER!
-THIS IS ONLY FOR HYNIX MEMORY!
+> THIS IS ONLY FOR BETA DRIVER!
+> THIS IS ONLY FOR HYNIX MEMORY!
 
-256 kb ROM:
-https://mega.nz/#!43xRHaaa!...
+> 256 kb ROM:
+> https://mega.nz/#!43xRHaaa!...
 
-512 kb ROM:
-https://mega.nz/#!5uwFBASK!...
+> 512 kb ROM:
+> https://mega.nz/#!5uwFBASK!...
 
-Only difference from my previous rom is lower clocks - 1100/2100 (prev. 1150/2150). 
-Yeah, this is the only way... (that I've found after 48 hours testing...).
+> Only difference from my previous rom is lower clocks - 1100/2100 (prev. 1150/2150). 
+> Yeah, this is the only way... (that I've found after 48 hours testing...).
 
-PLEASE NOTICE! DO NOT MODIFY CLOCKS IN MSI AB OR VIA MINER!
+> PLEASE NOTICE! DO NOT MODIFY CLOCKS IN MSI AB OR VIA MINER!
 
-Target clocks and voltage need to be flashed in bios. 
-This is because when you set clocks to any other values than stored in bios using MSI Afterburner (4.4.0 beta 15 works fine with beta driver) or via miner, 
-driver will reset voltage settings to defaults. 
-So you'll get power consumption on GPU = 135-140W (from wall = even higher), and temp about 65 degrees. Beta driver, so...
+> Target clocks and voltage need to be flashed in bios. 
+> This is because when you set clocks to any other values than stored in bios using MSI Afterburner (4.4.0 beta 15 works fine with beta driver) or via miner, 
+> driver will reset voltage settings to defaults. 
+> So you'll get power consumption on GPU = 135-140W (from wall = even higher), and temp about 65 degrees. Beta driver, so...
 
-Results with 6 GPU rig (ETH-Only mode):
-178 mH/s
-~90w on GPU
-0 memory controller errors
-~2.5 shares/minute (ethermine.org)
+> Results with 6 GPU rig (ETH-Only mode):
+> 178 mH/s
+> ~90w on GPU
+> 0 memory controller errors
+> ~2.5 shares/minute (ethermine.org)
 
-To say the true, although hashrate is 178, final outcome is the same to prev., 
-when I was using official driver and set 1200/2200 clocks for core and mem, and had 175 mH/s on 137 epoch. 
-It was about 2.5 shares per minute....
+> To say the true, although hashrate is 178, final outcome is the same to prev., 
+> when I was using official driver and set 1200/2200 clocks for core and mem, and had 175 mH/s on 137 epoch. 
+> It was about 2.5 shares per minute....
 
-If any of you guys figure out how to get better results, please, share with others.
+> If any of you guys figure out how to get better results, please, share with others.
 
 
 
