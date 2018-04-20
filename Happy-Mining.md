@@ -1,5 +1,8 @@
 Classification: Unclassified/Unprotected
 
+OS INSTALLATION & GPU CONFIGURATION 
+GPU BIOS DRIVER SETUP & MINING CONFIGURATION
+SSD CLONING
 
 # OS INSTALLATION & GPU CONFIGURATION 
 
@@ -84,7 +87,7 @@ STOP WINDOWS UPDATE #DOUBLECHECK
 
 Rif. http://1stminingrig.com/best-windows-setup-configuration-tweaks-for-mining/
 
-## GPU BIOS DRIVER SETUP & MINING CONFIGURATION
+# GPU BIOS DRIVER SETUP & MINING CONFIGURATION
 
 **TOOLS AND SOFTWARE USED:**
 - Windows 10 (https://www.microsoft.com/en-us/software-download/windows10 - Create Windows 10 installation media - USB flash drive)
@@ -185,7 +188,6 @@ Steps taken:
 7. Start it up, (if you see it saying SELECT PROPPER BOOT DEVICE you forgot ALL THE PARTITIONS on cloning)
 8. After startup, reinstall the AMD Mining drivers and after install close the AMD installer and run the atikmdag patcher BEFORE RESARTING!
 9. You are done!
-===
 
 
 > COMMENTS:
