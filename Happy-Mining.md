@@ -1,6 +1,6 @@
 Classification: Unclassified/Unprotected
 
-OS INSTALLATION & GPU CONFIGURATION 
+OS INSTALLATION & GPU CONFIGURATION
 GPU BIOS DRIVER SETUP & MINING CONFIGURATION
 SSD CLONING
 
@@ -163,12 +163,12 @@ Download and extract Claymore miner
 Right click on start.bat fileand click “Edit“
 Paste the following code:
 
-`setx GPU_FORCE_64BIT_PTR 0`
-`setx GPU_MAX_HEAP_SIZE 100`
-`setx GPU_USE_SYNC_OBJECTS 1`
-`setx GPU_MAX_ALLOC_PERCENT 100`
-`setx GPU_SINGLE_ALLOC_PERCENT 100`
-`EthDcrMiner64.exe -epool pirl-pool.com:8002 -eworker rig1 -ewal 0x000000000000000 -epsw x -dpool stratum+tcp://dcr.suprnova.cc:3252 -dwal USER.rig1 -dpsw x -allpools 1 -etha 0 -dcri 33 -r 60 -tstop 85 -tt 65 -fanmin 40 -fanmax 100 -cclock 1200 -mclock 2250 -cvddc 970 -mvddc 950`
+>  setx GPU_FORCE_64BIT_PTR 0
+>  setx GPU_MAX_HEAP_SIZE 100
+>  setx GPU_USE_SYNC_OBJECTS 1
+>  setx GPU_MAX_ALLOC_PERCENT 100
+>  setx GPU_SINGLE_ALLOC_PERCENT 100
+>  EthDcrMiner64.exe -epool pirl-pool.com:8002 -eworker rig1 -ewal 0x000000000000000 -epsw x -dpool stratum+tcp://dcr.suprnova.cc:3252 -dwal USER.rig1 -dpsw x -allpools 1 -etha 0 -dcri 33 -r 60 -tstop 85 -tt 65 -fanmin 40 -fanmax 100 -cclock 1200 -mclock 2250 -cvddc 970 -mvddc 950
 
 (replace details with yours)
 
