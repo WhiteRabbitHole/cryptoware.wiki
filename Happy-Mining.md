@@ -176,6 +176,9 @@ save,close and run start.bat
 
 # SSD CLONING
 
+1. use usb linux bootable distro 
+2. dd if=/dev/oldsataspinningdisk of=/dev/newssd bs=64K conv=noerror,sync
+
 how to clone an SSD of a mining rig, to an SSD of a NEW mining rig so that it takes all the settings, programs and the system with it so it is a plug and play for building multiple rigs very fast.
 
 Steps taken:
