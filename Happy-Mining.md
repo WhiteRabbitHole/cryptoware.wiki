@@ -31,9 +31,19 @@ https://www.msi.com/Motherboard/support/Z270-A-PRO#down-driver&Win10%2064
 -  Once you turn the PC on, go to the BIOS and press F7 for advanced settings. Once there, go to M-Flash (bottom left side of the screen); you will be asked to confirm whether you want the system to reboot and enter Flash mode. Click on yes and wait for the system to reboot.
 -  You will see an M-Flash screen that will ask you to choose the file containing the firmware. Locate it in your pen drive (File name: E7A12IMS.170), select it and confirm selection.
 - After you do that, wait for the BIOS to update.
-- Now, go to the BIOS, Settings -> Advanced -> PCI Subsystem Settings
-Change ‘PEG0’ and ‘PEG1’ values to ‘Gen1’
-Set ‘Above 4G Decoding’ to ‘Enabled’
+- Now, go to the BIOS, Settings -> Advanced
+- Update the following settings:
+- Advanced > System Agent (SA) Configuration > DMI/OPI Configuration > DMI Max Link Speed: Gen1
+- Advanced > System Agent (SA) Configuration > PEG Port Configuration > All PCIEX16_x to : Gen1
+- Advanced > PCH Storage Configuration > All SATA devices that do NOT have an SSD set to: Disabled
+- Advanced > PCH Configuration > PCI Express Configuration > PCIe Speed set to: Gen1
+- Advanced > Onboard Devices Configuration > HD Audio Controller: Disabled
+- Advanced > APM Configuration > Restore AC Power Loss: Power On (optional. this is for hard crashes or power interruption reboots once mining)
+- Boot > Fast Boot: Disabled
+- Boot > Above 4G Decoding: Enabled
+
+
+
 
 - That’s all you have to do. Leave the other settings unchanged; save the settings and plug in the extended USB risers 
 and the HDMI cable to the graphics card.
